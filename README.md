@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# weather-app
+A simple React weather app that allows users to enter a city name and fetch real-time weather data using the OpenWeatherMap API. Built with React and Axios, the app displays temperature, weather conditions, and a brief description for any city in the world.
+>>>>>>> 4e78709d52372e2248901ca4b4568467c14b21b6
